@@ -1,0 +1,17 @@
+pandas==3.0.6
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+matplotlib==3.11.2
+seaborn==0.13.2
+mlflow==3.18.1
+joblib==1.6.0
+fastapi==0.168.0
+uvicorn==0.57.0
+streamlit==1.68.0
+plotly==7.2.0
+httpx==0.29.0
+pytest==9.2.0
+jupyter
